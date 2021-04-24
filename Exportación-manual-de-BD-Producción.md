@@ -15,7 +15,7 @@ Nota: Se presenta un error de llave foranea en algunos registros. No afecta el f
 
 3. Cargar dumps via CLI.
 
-`> sudo mysql`
+`$ sudo mysql`
 
 `mysql> use dbname;`
 
