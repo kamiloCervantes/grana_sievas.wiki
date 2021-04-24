@@ -14,3 +14,7 @@ Tablas:
 Nota: Se presenta un error de llave foranea en algunos registros. No afecta el funcionamiento del ambiente dev.
 
 3. Cargar dumps via CLI.
+
+`> sudo mysql
+ mysql> use dbname;
+ mysql> source path_to_file/file.sql`
