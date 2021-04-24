@@ -12,3 +12,5 @@ Tablas:
 2. Exportar las demás tablas via phpMyAdmin
 
 Nota: Se presenta un error de llave foranea en algunos registros. No afecta el funcionamiento del ambiente dev.
+
+3. Cargar dumps via CLI.
